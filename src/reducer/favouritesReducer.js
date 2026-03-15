@@ -1,4 +1,5 @@
-export const initialState = JSON.parse(localStorage.getItem("favourites")) || [];
+export const initialState =
+  JSON.parse(localStorage.getItem("favourites")) || [];
 
 export function favouritesReducer(state, action) {
   switch (action.type) {
